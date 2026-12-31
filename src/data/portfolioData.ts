@@ -14,8 +14,8 @@ const getAssetPath = (path: string) => {
 
 export const navItems: NavItem[] = [
 { label: "Home", href: "#home" },
-{ label: "Skills", href: "#skills" },
 { label: "Projects", href: "#projects" },
+{ label: "Skills", href: "#skills" },
 { label: "Certifications", href: "#certifications" },
 { label: "Education", href: "#education" },
 { label: "Contact", href: "#contact" },
@@ -25,7 +25,7 @@ export const homeData: HomeData = {
 firstName: "John Maxine",
 lastName: "Reyes",
 role: "Software Developer",
-summary: "BS in Information Technology student from STI College Batangas. Dedicated to building scalable and mantainable web and mobile applications by applying clean architechture and software engineering principles.",
+summary: "BS in Information Technology student from STI College Batangas, focused on building scalable and maintainable web and mobile applications through clean architecture and sound software engineering principles.",
 avatarUrl:  getAssetPath("/images/avatar.jpg"),
 resumeUrl:  getAssetPath("/pdfs/resume.pdf"),
 coverLetterUrl: getAssetPath("/images/cover_letter.jpg"),
@@ -59,7 +59,7 @@ export const skillCategories: SkillCategory[] = [
     ],
 },
 {
-    category: "Backend, Database, & Infrastucture",
+    category: "Backend, Database & Infrastructure",
     skills: [
     { name: "MySQL", icon: "mysql" },
     { name: "MongoDB", icon: "mongodb" },
@@ -76,7 +76,7 @@ export const skillCategories: SkillCategory[] = [
     { name: "Git", icon: "git" },
     { name: "GitHub", icon: "github" },
     { name: "VS Code", icon: "vscode" },
-    { name: "Visual Sudio", icon: "visualstudio" },
+    { name: "Visual Studio", icon: "visualstudio" },
     ],
 },
 {
@@ -103,7 +103,7 @@ export const projects: Project[] = [
     technologies: ["Laravel", "Tailwind CSS", "Supabase", "PostgreSQL", "Semaphore API"],
     description: "Developed a multi-role web portal for students, teachers, registrars, and cashiers featuring synchronized data workflows and role-based access control. Integrated SMS notifications.",
     liveUrl: "https://gscab.tech",
-    githubUrl: "https://github.com/",
+    githubUrl: "",
 },
 {
     id: "sonlight",
@@ -111,7 +111,7 @@ export const projects: Project[] = [
     dateRange: "2024",
     image: getAssetPath("/images/projects/sonlight.png"),
     technologies: ["HTML5", "CSS3", "JavaScript"],
-    description: "Collaborated in a web application of a business concept in the Technopreneurship course of the BSIT program of STI College Batangas.",
+    description: "Collaborated on a web application for a business concept developed in the Technopreneurship course of the BSIT program at STI College Batangas.",
     liveUrl: "https://iskadoodle.github.io/SONLIGHT/",
     githubUrl: "https://github.com/iSkaDoodle/SONLIGHT",
 },
@@ -120,15 +120,15 @@ export const projects: Project[] = [
 export const certifications: Certification[] = [
     {
         id: "aws-certificate",
-        title: "Cloud Foundations",
+        title: "AWS Academy Cloud Foundations",
         issuer: "AWS Academy",
         date: "October 2026",
-        imageUrl: getAssetPath("/images/certs//aws-certificate.jpg"),
+        imageUrl: getAssetPath("/images/certs/aws-certificate.jpg"),
         pdfUrl: "/pdfs/resume.pdf",
     },
     {
         id: "codefest-certificate",
-        title: "Tagisan ng Talino: Codefest Local Level Champion",
+        title: "Codefest Local Level Champion",
         issuer: "STI College Batangas",
         date: "March 2026",
         imageUrl: getAssetPath("/images/certs/codefest-certificate.jpg"),
@@ -136,8 +136,8 @@ export const certifications: Certification[] = [
     },
     {
         id: "sap-certificate",
-        title: "SAP Training Program Certificate of Participation",
-        issuer: "SAP University Alliences",
+        title: "SAP Training Program Participation",
+        issuer: "SAP University Alliances",
         date: "June 2025",
         imageUrl: getAssetPath("/images/certs/sap-certificate.jpg"),
         pdfUrl: "",
@@ -152,14 +152,14 @@ export const certifications: Certification[] = [
     },
     {
         id: "technopreneurship-certificate",
-        title: "TECHNOPRENEURSHIP: GOVERNMENT INITIATIVE FOR STARTUP SUCCESS (DSDAP CARAVAN)",
+        title: "Technopreneurship: Government Initiative for Startup Success",
         issuer: "DICT Region IV-A",
         date: "May 2024",
         imageUrl: getAssetPath("/images/certs/technopreneurship-certificate.jpg"),
         pdfUrl: "",
     },
     {
-        id: "cyberseurity-awareness-certificate",
+        id: "cybersecurity-awareness-certificate",
         title: "Cybersecurity Awareness for STI College - Batangas",
         issuer: "DICT Region IV-A",
         date: "May 2024",

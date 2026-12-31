@@ -14,65 +14,66 @@ export const ContactSection: React.FC = () => {
   };
 
   return (
-    <section id="contact" className="py-20 bg-gray-200/50 dark:bg-gray-900/50 transition-colors duration-300">
-      <div className="max-w-6xl mx-auto px-6">
+    <section id="contact" className="section-shell relative overflow-hidden bg-emerald-950 text-white">
+      <div className="pointer-events-none absolute -right-20 -top-28 size-96 rounded-full border border-emerald-700/40" />
+      <div className="pointer-events-none absolute right-10 -top-10 size-64 rounded-full border border-emerald-700/40" />
+      <div className="site-container relative">
         
         {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-16">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-100 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300 text-xs font-semibold mb-4">
+        <div className="section-header" data-reveal>
+          <div className="section-kicker text-emerald-300">
             <Mail className="w-3.5 h-3.5" />
-            Get in Touch
+            Start a conversation
           </div>
           
-          <h2 className="text-3xl md:text-5xl font-bold text-gray-900 dark:text-white tracking-tight mb-4 leading-tight">
-            Let's <span className="text-emerald-600 dark:text-emerald-400">Work</span> <br />
-            <span className="font-serif italic font-normal text-gray-900 dark:text-white">Together.</span>
+          <h2 className="section-title max-w-3xl text-white">
+            Have an idea? <span className="section-title--serif text-emerald-300">Let's talk.</span>
           </h2>
 
-          <p className="text-gray-600 dark:text-gray-400 text-base">
-            Have a project in mind? Drop a message below and I'll get back to you promptly.
+          <p className="section-copy text-emerald-100/70">
+            I'm open to OJT roles, collaborative projects, and conversations about building better software.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-12">
           
           {/* Contact Info Column */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="bg-white dark:bg-gray-900 p-8 rounded-2xl border border-gray-100 dark:border-gray-800 shadow-sm space-y-6">
-              <h3 className="text-xl font-bold text-gray-900 dark:text-white">Contact Information</h3>
+            <div className="space-y-6 rounded-[2rem] border border-white/10 bg-white/8 p-8 shadow-2xl shadow-black/10 backdrop-blur-sm" data-reveal>
+              <h3 className="text-xl font-bold text-white">Contact Information</h3>
               
-              <div className="space-y-4 text-sm text-gray-600 dark:text-gray-400">
+              <div className="space-y-5 text-sm text-emerald-50/70">
                 <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <div className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/10 text-emerald-300">
                     <Mail className="w-4 h-4" />
                   </div>
                   <div>
-                    <p className="font-semibold text-gray-900 dark:text-white">Email</p>
-                    <a href={`mailto:reyesmaxine164@gmail.com`} className="hover:text-emerald-600 transition-colors">
+                    <p className="font-semibold text-white">Email</p>
+                    <a href={`mailto:reyesmaxine164@gmail.com`} className="transition-colors hover:text-emerald-300">
                       reyesmaxine164@gmail.com
                     </a>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 text-emerald-600 dark:text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <div className="mt-0.5 flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-white/10 text-emerald-300">
                     <MapPin className="w-4 h-4" />
                   </div>
                   <div>
-                    <p className="font-semibold text-gray-900 dark:text-white">Location</p>
+                    <p className="font-semibold text-white">Location</p>
                     <p>Batangas, Philippines</p>
                   </div>
                 </div>
               </div>
 
-              <div className="pt-6 border-t border-gray-100 dark:border-gray-800">
-                <p className="text-xs font-semibold uppercase tracking-wider text-gray-400 dark:text-gray-500 mb-3">Social Profiles</p>
+              <div className="border-t border-white/10 pt-6">
+                <p className="mb-3 text-xs font-semibold uppercase tracking-wider text-emerald-200/50">Social Profiles</p>
                 <div className="flex items-center gap-3">
                   <a
                     href={homeData.socialLinks.github}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-4 py-2 rounded-xl bg-gray-50 dark:bg-gray-800 hover:bg-emerald-50 dark:hover:bg-emerald-950/50 hover:text-emerald-700 dark:hover:text-emerald-300 text-gray-700 dark:text-gray-300 text-xs font-semibold border border-gray-100 hover:border-emerald-300/80 dark:border-gray-700 transition-colors"
+                    className="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs font-semibold text-emerald-50 transition-colors hover:bg-white/10"
                   >
                     GitHub
                   </a>
@@ -80,7 +81,7 @@ export const ContactSection: React.FC = () => {
                     href={homeData.socialLinks.linkedin}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-4 py-2 rounded-xl bg-gray-50 dark:bg-gray-800 hover:bg-emerald-100/80 dark:hover:bg-emerald-950/50 hover:text-emerald-700 dark:hover:text-emerald-300 text-gray-700 dark:text-gray-300 text-xs font-semibold border border-gray-100 hover:border-emerald-300/80 dark:border-gray-700 transition-colors"
+                    className="rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs font-semibold text-emerald-50 transition-colors hover:bg-white/10"
                   >
                     LinkedIn
                   </a>
@@ -91,16 +92,17 @@ export const ContactSection: React.FC = () => {
 
           {/* Contact Form Column */}
           <div className="lg:col-span-7">
-            <div className="bg-white dark:bg-gray-900 p-8 rounded-2xl border border-gray-100 dark:border-gray-800 shadow-sm relative">
-              <h3 className="text-xl font-bold text-gray-900 dark:text-white mb-6">Drop a Message</h3>
+            <div className="relative rounded-[2rem] bg-white p-7 text-slate-950 shadow-2xl shadow-black/15 sm:p-9 dark:bg-slate-900 dark:text-white" data-reveal>
+              <h3 className="mb-2 text-2xl font-bold text-gray-900 dark:text-white">Send a quick note</h3>
+              <p className="mb-6 text-sm text-slate-500 dark:text-slate-400">Portfolio form preview. Use email for direct delivery.</p>
               {submitted ? (
                 <div className="py-16 text-center space-y-4">
                   <div className="w-12 h-12 rounded-full bg-emerald-50 dark:bg-emerald-950/50 text-emerald-600 dark:text-emerald-400 flex items-center justify-center mx-auto">
                     <CheckCircle2 className="w-6 h-6" />
                   </div>
-                  <h3 className="text-xl font-bold text-gray-900 dark:text-white">Message Sent Successfully!</h3>
+                  <h3 className="text-xl font-bold text-gray-900 dark:text-white">Demo Form Completed</h3>
                   <p className="text-sm text-gray-600 dark:text-gray-400 max-w-sm mx-auto">
-                    Thank you for reaching out. I'll review your message and get back to you as soon as possible.
+                    This portfolio preview does not send messages yet. Please use the email address shown here to contact me directly.
                   </p>
                   <button
                     onClick={() => setSubmitted(false)}
@@ -157,7 +159,7 @@ export const ContactSection: React.FC = () => {
                     type="submit"
                     className="w-full inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white font-medium px-6 py-3 rounded-xl shadow-sm transition-all text-sm"
                   >
-                    Send Message
+                    Preview Submission
                     <Send className="w-4 h-4" />
                   </button>
                 </form>
